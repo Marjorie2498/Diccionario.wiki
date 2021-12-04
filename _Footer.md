@@ -1,0 +1,2 @@
+Gorra
+Prenda de vestir
