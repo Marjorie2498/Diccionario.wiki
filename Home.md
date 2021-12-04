@@ -1,0 +1,7 @@
+Pantalón
+Prenda de vestir
+
+
+
+
+
